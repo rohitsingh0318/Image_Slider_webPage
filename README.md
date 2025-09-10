@@ -47,5 +47,3 @@ Image_Slider_webPage/
 🌍 Live Demo
 
 👉 Click Here : https://rohitsingh0318.github.io/Image_Slider_webPage/
-
-(Enable GitHub Pages to make this work)
