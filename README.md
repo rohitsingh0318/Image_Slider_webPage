@@ -1,5 +1,3 @@
-# 🌟 Image Slider WebPage  
-
 A fully responsive **Image Slider Website** built using **HTML, CSS, and JavaScript**.  
 This project includes a **Hero Section with slider** and multiple sections like **About, Portfolio, Blog, Services, and Contact**.  
 
@@ -27,8 +25,7 @@ This project includes a **Hero Section with slider** and multiple sections like 
 ---
 
 ## 📸 Preview  
-![Preview](./preview.png)  
-*(Replace with your own screenshot or demo GIF)*  
+<img width="1907" height="977" alt="image" src="https://github.com/user-attachments/assets/03402d40-8207-42d8-a9d2-f981c4c06576" /># 🌟 Image Slider WebPage    
 
 ---
 
@@ -49,6 +46,6 @@ Image_Slider_webPage/
 
 🌍 Live Demo
 
-👉 Click Here
+👉 Click Here : https://rohitsingh0318.github.io/Image_Slider_webPage/
 
 (Enable GitHub Pages to make this work)
